@@ -1,0 +1,17 @@
+{
+    "ui": {
+        "fontFamily": "Arbeit Pro", 
+        "fallbacks": [
+            "Segoe UI",
+            "sans-serif"
+        ]
+    },
+    "code": {
+        "fontFamily": "Arbeit Technik", 
+        "fallbacks": [
+            "Courier New",
+            "monospace"
+        ]
+    },
+    "version": 1
+}
