@@ -359,7 +359,7 @@ code, pre, kbd, samp, .cm-editor, .cm-editor *, .monaco-editor, .monaco-editor *
 }
 "@
 
-# --- HELPER FUNCTIONS ---
+# --- helper-function ---
 function Sync-CoreCssPatch {
     param([string]$CssPath, [string]$Styles)
     if (!(Test-Path $CssPath)) { return $false }

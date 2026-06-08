@@ -6,7 +6,6 @@ One home-level font kit for VS Code-family editors and Codex webviews.
 
 - `docs/font-kit-language`: full language-style reference
 - `docs/font-kit-operational-guide`: operational guide for humans and agents
-- `docs/AGENTS.md`: short operational guide for agents
 
 ## Files
 
