@@ -1,17 +1,18 @@
 {
-    "ui": {
-        "fontFamily": "Arbeit Pro", 
-        "fallbacks": [
-            "Segoe UI",
-            "sans-serif"
-        ]
-    },
-    "code": {
-        "fontFamily": "Arbeit Technik", 
-        "fallbacks": [
-            "Courier New",
-            "monospace"
-        ]
-    },
-    "version": 1
+    "ui":  {
+               "fontFamily":  "Schengen B",
+               "fallbacks":  [
+                                 "Segoe UI",
+                                 "sans-serif"
+                             ]
+           },
+    "code":  {
+                 "fontFamily":  "Schengen B Mono",
+                 "fallbacks":  [
+                                   "Courier New",
+                                   "monospace"
+                               ]
+             },
+    "version":  1
 }
+
